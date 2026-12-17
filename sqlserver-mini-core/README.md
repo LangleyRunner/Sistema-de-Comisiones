@@ -6,7 +6,7 @@ Proyecto académico pequeño para filtrar ventas por un rango de fechas y calcul
 
 [Ver el video del proyecto en YouTube](https://youtu.be/Q2Ih98I8owg)
 
-El video aparece como no listado, por lo que se abre con el enlace. El enunciado dice “link público”. Comprueba que el profesor acepte un video no listado o cambia su visibilidad a Público en YouTube Studio.
+El video quedó configurado como Público en YouTube.
 
 ## Ejecutar en Windows
 

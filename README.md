@@ -10,7 +10,7 @@ Aplicación académica original para administrar vendedores, registrar ventas y 
 
 ## Entrega para la actividad
 
-- **Video explicativo:** [Ver en YouTube](https://youtu.be/Q2Ih98I8owg). El enlace se abre, pero el video aparece como no listado. Confirma que el profesor acepte ese estado o cámbialo a Público.
+- **Video explicativo:** [Ver en YouTube](https://youtu.be/Q2Ih98I8owg). El video quedó configurado como Público en YouTube.
 - **Repositorio Git:** [Sistema-de-Comisiones](https://github.com/LangleyRunner/Sistema-de-Comisiones).
 - **Mini-core con SQL Server:** [Abrir la carpeta del proyecto](https://github.com/LangleyRunner/Sistema-de-Comisiones/tree/main/sqlserver-mini-core). Incluye el script SQL, la app MVC de Node.js y el guion.
 - **Aplicación publicada existente:** [Abrir Netlify](https://creative-twilight-9fe0c4.netlify.app). Esta publicación corresponde a la versión SQLite del repositorio. No es un despliegue conectado a la versión SQL Server de la carpeta anterior.
