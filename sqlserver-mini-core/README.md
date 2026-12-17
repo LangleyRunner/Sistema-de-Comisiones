@@ -15,7 +15,7 @@ El video quedó configurado como Público en YouTube.
 3. Ejecuta `ejecutar.bat`. La aplicación abre `http://127.0.0.1:3001`.
 4. Si la pantalla indica “Datos de prueba”, la página no logró conectar a SQL Server. No afirmes que la vista está conectada hasta ver “SQL Server”.
 
-Requiere Node.js y `sqlcmd` con el controlador ODBC de SQL Server.
+Requiere Node.js y `sqlcmd` con el controlador ODBC de SQL Server. Para autenticación SQL en hosting, define `SQL_SERVER`, `SQL_DATABASE`, `SQL_USER` y `SQL_PASSWORD` como variables de entorno protegidas. No guardes la contraseña en el repositorio. Si no defines usuario y contraseña, la ejecución local usa autenticación integrada de Windows.
 
 ## Estructura MVC
 

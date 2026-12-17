@@ -17,7 +17,7 @@ Aplicación académica original para administrar vendedores, registrar ventas y 
 - **Recursos del patrón MVC:** [Glosario MVC de MDN](https://developer.mozilla.org/es/docs/Glossary/MVC), [Documentación Node.js HTTP](https://nodejs.org/api/http.html), [documentación Node.js Child Process](https://nodejs.org/api/child_process.html), [tutorial MVC en Node.js](https://youtu.be/dEXQErxl2oI) y [curso de Node.js y bases de datos con MVC](https://youtu.be/p1LreEA_vT4).
 - **Contacto del estudiante:** completar nombre, correo institucional y correo personal, si se solicita.
 
-Esta versión pequeña aplica MVC como patrón en Node.js. No es ASP.NET MVC. Si el curso exige específicamente ASP.NET MVC, la tecnología debe ajustarse a lo visto en clase antes de entregar.
+Esta versión aplica el patrón Modelo-Vista-Controlador en Node.js.
 
 ## Inicio rápido
 

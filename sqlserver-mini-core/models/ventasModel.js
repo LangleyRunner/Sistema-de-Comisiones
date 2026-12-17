@@ -30,7 +30,11 @@ SELECT JSON_QUERY((SELECT v.VentaId, CONCAT(d.Nombre, ' ', d.Apellido) AS Vended
 FOR JSON PATH, WITHOUT_ARRAY_WRAPPER;`;
 
   return new Promise((resolve, reject) => {
-    execFile(config.sqlcmd, ['-S', config.server, '-E', '-C', '-l', '2', '-d', config.database, '-b', '-w', '65535', '-y', '0', '-Q', query], { windowsHide: true, timeout: 6000, maxBuffer: 1024 * 1024 }, (error, stdout, stderr) => {
+    if (Boolean(config.sqlUser) !== Boolean(config.sqlPassword)) return reject(new Error('Configura SQL_USER y SQL_PASSWORD al mismo tiempo.'));
+    const authArgs = config.sqlUser ? ['-U', config.sqlUser] : ['-E'];
+    const env = { ...process.env };
+    if (config.sqlPassword) env.SQLCMDPASSWORD = config.sqlPassword;
+    execFile(config.sqlcmd, ['-S', config.server, ...authArgs, '-C', '-l', '2', '-d', config.database, '-b', '-w', '65535', '-y', '0', '-Q', query], { windowsHide: true, timeout: 6000, maxBuffer: 1024 * 1024, env }, (error, stdout, stderr) => {
       if (error) return reject(new Error((stderr || stdout || error.message).trim()));
       try {
         const json = stdout.trim().split(/\r?\n/).map(line => line.trim()).find(line => line.startsWith('{')) || '';
@@ -61,3 +65,4 @@ async function obtenerComisiones(desde, hasta) {
 }
 
 module.exports = { obtenerComisiones };
+
