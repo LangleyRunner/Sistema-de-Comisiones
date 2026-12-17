@@ -14,7 +14,7 @@ Aplicación académica original para administrar vendedores, registrar ventas y 
 - **Repositorio Git:** [Sistema-de-Comisiones](https://github.com/LangleyRunner/Sistema-de-Comisiones).
 - **Mini-core con SQL Server:** [Abrir la carpeta del proyecto](https://github.com/LangleyRunner/Sistema-de-Comisiones/tree/main/sqlserver-mini-core). Incluye el script SQL, la app MVC de Node.js y el guion.
 - **Aplicación publicada existente:** [Abrir Netlify](https://creative-twilight-9fe0c4.netlify.app). Esta publicación corresponde a la versión SQLite del repositorio. No es un despliegue conectado a la versión SQL Server de la carpeta anterior.
-- **Recursos del patrón MVC:** [Documentación Node.js HTTP](https://nodejs.org/api/http.html), [documentación Node.js Child Process](https://nodejs.org/api/child_process.html), [tutorial MVC en Node.js](https://youtu.be/dEXQErxl2oI) y [curso de Node.js y bases de datos con MVC](https://youtu.be/p1LreEA_vT4).
+- **Recursos del patrón MVC:** [Glosario MVC de MDN](https://developer.mozilla.org/es/docs/Glossary/MVC), [Documentación Node.js HTTP](https://nodejs.org/api/http.html), [documentación Node.js Child Process](https://nodejs.org/api/child_process.html), [tutorial MVC en Node.js](https://youtu.be/dEXQErxl2oI) y [curso de Node.js y bases de datos con MVC](https://youtu.be/p1LreEA_vT4).
 - **Contacto del estudiante:** completar nombre, correo institucional y correo personal, si se solicita.
 
 Esta versión pequeña aplica MVC como patrón en Node.js. No es ASP.NET MVC. Si el curso exige específicamente ASP.NET MVC, la tecnología debe ajustarse a lo visto en clase antes de entregar.

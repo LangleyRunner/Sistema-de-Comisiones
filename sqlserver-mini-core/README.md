@@ -31,6 +31,7 @@ Las tablas son `Vendedor`, `Ventas` y `Reglas`. `Ventas` tiene claves foráneas 
 
 Documentación técnica consultada para este proyecto:
 
+- [MVC como patrón (MDN)](https://developer.mozilla.org/es/docs/Glossary/MVC)
 - [Node.js HTTP](https://nodejs.org/api/http.html)
 - [Node.js Child Process](https://nodejs.org/api/child_process.html)
 - [Restricciones de clave principal y clave externa en SQL Server](https://learn.microsoft.com/es-es/sql/relational-databases/tables/primary-and-foreign-key-constraints?view=sql-server-ver17)
