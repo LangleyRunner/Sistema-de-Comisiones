@@ -1,0 +1,46 @@
+GUION PARA EL VIDEO
+Proyecto de comisiones de ventas
+Duración aproximada: 3 a 4 minutos
+
+ANTES DE GRABAR
+- Abre `comisiones.sql` en SSMS.
+- Abre el proyecto `ComisionesSimple` en Visual Studio Code.
+- Abre la página de la aplicación en el navegador.
+- Revisa el indicador de la parte superior. Si dice “Datos de prueba”, explica que son registros de demostración. Si dice “SQL Server”, puedes decir que la página consultó la base real.
+
+1. PRESENTACIÓN — PÁGINA
+Muestra el título y los campos Desde y Hasta.
+
+Di:
+“Hola, voy a explicar mi proyecto de comisiones de ventas. El objetivo es elegir un rango de fechas, ver las ventas realizadas y calcular la comisión de cada vendedor. El proyecto tiene las tablas Vendedor, Ventas y Reglas.”
+
+2. BASE DE DATOS — SSMS
+En `comisiones.sql`, muestra primero la creación de la base `ComisionesVentas`. Después baja a las tablas y señala las llaves primarias y foráneas. Luego muestra los registros de ejemplo, la consulta de detalle y el resumen por vendedor.
+
+Di:
+“En SQL Server se crea la base ComisionesVentas. Vendedor guarda los datos de cada persona, Reglas guarda el porcentaje y Ventas relaciona la venta con el vendedor y la regla aplicada. Las llaves foráneas mantienen esas relaciones. La comisión se calcula multiplicando el monto por el porcentaje y dividiendo para cien.”
+
+“En esta consulta uso las fechas inicial y final, uno las tres tablas y agrupo las ventas por vendedor. El rango incluye el primer y el último día.”
+
+3. CÓDIGO — VISUAL STUDIO CODE
+En el Explorador de VS Code, muestra estas partes en orden:
+1. `config.js`, donde se indica el servidor y la base de datos.
+2. `models/ventasModel.js`, donde está la consulta SQL, las uniones y el cálculo de la comisión.
+3. `controllers/ventasController.js`, donde se validan las fechas y se coordina la búsqueda.
+4. `views/ventasView.js`, donde se dibujan el formulario y las tablas.
+5. `server.js`, donde se atiende la ruta principal de la página.
+
+Di:
+“Organicé el código en Modelo, Controlador y Vista. El modelo consulta SQL Server. El controlador valida las fechas y llama al modelo. La vista muestra los datos. También está `server.js`, que abre la página local.”
+
+4. FILTRO — PÁGINA
+Selecciona del 1 al 31 de octubre de 2026 y pulsa Consultar. Muestra el detalle, el resumen y el total. Después cambia el rango al 2 de noviembre de 2026.
+
+Di:
+“Para octubre aparecen tres ventas. Ana tiene dos ventas y suma veinticinco dólares de comisión. Luis tiene una venta y suma dos dólares con cincuenta. La comisión del período es veintisiete dólares con cincuenta. Para el 2 de noviembre aparece la venta de la impresora y su comisión de quince dólares.”
+
+5. CIERRE
+“Así se puede consultar un período, revisar las ventas y calcular la comisión con las reglas relacionadas. Gracias.”
+
+NOTA PARA SER PRECISO
+No digas que la página está conectada a SQL Server si el indicador dice “Datos de prueba”. En ese caso, explica que la página usa registros de demostración y muestra en SSMS la consulta ejecutada sobre la base.

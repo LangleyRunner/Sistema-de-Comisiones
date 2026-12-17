@@ -1,0 +1,9 @@
+{
+  "name": "comisiones-ventas-mvc",
+  "version": "1.0.0",
+  "description": "Consulta de ventas y comisiones por rango de fechas con SQL Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
